@@ -1,0 +1,7 @@
+class Solution(object):
+    def firstUniqChar(self, s):
+
+        for i in range(len(s)):
+            if s.index(s[i]) == s.rindex(s[i]):
+                return i
+        return -1
