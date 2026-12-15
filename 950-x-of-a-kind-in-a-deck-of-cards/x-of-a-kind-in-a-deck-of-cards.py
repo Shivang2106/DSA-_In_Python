@@ -17,7 +17,5 @@ class Solution(object):
 
             while b != 0:
                 a, b = b, a % b
-
             result = a
-
         return result >= 2
