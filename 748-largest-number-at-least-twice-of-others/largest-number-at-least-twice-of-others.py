@@ -3,11 +3,10 @@ class Solution(object):
 
         temp = nums[:]
         nums.sort()
-        largest = nums[-1]
         for i in range(len(temp)):
-            if largest < 2*temp[i] and temp[i] != largest:
+            if nums[-1] < 2*temp[i] and temp[i] != nums[-1]:
                 return -1
-            if temp[i] == largest:
+            if temp[i] == nums[-1]:
                 idx = i
         return idx
         
